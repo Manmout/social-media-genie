@@ -1,0 +1,106 @@
+{
+  "trend": "AI in Commercial Aviation",
+  "slug": "ai-commercial-aviation",
+  "research_date": "2026-11-26",
+  "sources": [
+    {
+      "id": 1,
+      "publisher": "FAA / US Department of Transportation",
+      "type": "Government press release",
+      "claim": "FAA awards Air Space Intelligence (ASI) the $875,950,000, 12-year FMDS/SMART contract under 'Modern Skies' initiative. ASI beat Palantir and Thales among 12 bidders. SMART platform targets initial operational deployment in fall 2026.",
+      "url": "https://www.faa.gov/newsroom/modern-skies-trumps-transportation-secretary-sean-p-duffy-selects-air-space-intelligence",
+      "verified": true,
+      "data_points": ["$875M contract value", "12-year contract term", "12 bidders total", "Palantir and Thales named as losers", "Fall 2026 target deployment"]
+    },
+    {
+      "id": 2,
+      "publisher": "TechCrunch",
+      "type": "News article",
+      "claim": "Skyryse raises $300M+ Series C at $1.15B valuation in February 2026, led by Autopilot Ventures and Fidelity. Total equity raised exceeds $605M since 2016 founding. SkyOS replaces mechanical yokes and cyclics in planes and helicopters.",
+      "url": "https://techcrunch.com/2026/02/03/skyryse-lands-another-300m-to-make-flying-even-helicopters-simple-and-safe/",
+      "verified": true,
+      "data_points": ["$300M+ Series C", "$1.15B valuation", "$605M+ total funding", "Autopilot Ventures lead investor"]
+    },
+    {
+      "id": 3,
+      "publisher": "MarketsandMarkets",
+      "type": "Market research report (press release)",
+      "claim": "AI in aviation market valued at USD 1.75 billion in 2025, projected to reach USD 4.86 billion by 2030 at a CAGR of 22.6%.",
+      "url": "https://www.marketsandmarkets.com/PressReleases/ai-in-aviation.asp",
+      "verified": true,
+      "notes": "Conservative estimate vs. Grand View Research ($7.8B in 2025) and Fortune Business Insights ($7.45B in 2025), which use broader market definitions",
+      "data_points": ["$1.75B market size 2025", "$4.86B market size 2030", "22.6% CAGR 2025-2030"]
+    },
+    {
+      "id": 4,
+      "publisher": "FourWeekMBA",
+      "type": "In-depth analysis",
+      "claim": "ASI's SMART platform manages traffic demand before flights take off using data from flight paths, real-time air traffic, weather, and controller staffing to predict congestion. The FMDS system will be the new technological backbone of the FAA's Air Traffic Control System Command Center.",
+      "url": "https://fourweekmba.com/ai-faa-air-space-intelligence-smart-twelve-year-contract/",
+      "verified": true,
+      "data_points": ["SMART manages pre-departure flow", "FMDS = new ATC Command Center backbone", "Fusion of weather + flight paths + staffing data"]
+    },
+    {
+      "id": 5,
+      "publisher": "Deloitte",
+      "type": "Industry analysis",
+      "claim": "AI enables real-time revenue optimization, predictive maintenance, and fuel efficiency improvements for commercial airlines. AI route optimization reduces fuel burn by 5-12% per flight.",
+      "url": "https://www.deloitte.com/ca/en/Industries/consumer/perspectives/aviation-ai-transformation.html",
+      "verified": true,
+      "data_points": ["5-12% fuel burn reduction", "Revenue management AI use case", "Predictive maintenance ROI"]
+    },
+    {
+      "id": 6,
+      "publisher": "OAG",
+      "type": "Industry blog (aviation data authority)",
+      "claim": "5 ways AI is improving aviation operations: weather intelligence (Tomorrow.io deployed at Delta/JetBlue/United), crew scheduling automation, predictive maintenance, fuel optimization, revenue management.",
+      "url": "https://www.oag.com/blog/five-ways-ai-is-improving-key-operational-areas-in-aviation",
+      "verified": true,
+      "data_points": ["Tomorrow.io named clients: Delta, JetBlue, United", "Crew scheduling AI use case confirmed", "Real-time weather rerouting capability"]
+    },
+    {
+      "id": 7,
+      "publisher": "SiliconAngle",
+      "type": "News article",
+      "claim": "Skyryse raises $300M for AI flight control system in February 2026, led by Autopilot Ventures and returning backer Fidelity Management. More than a half-dozen institutional backers joined.",
+      "url": "https://siliconangle.com/2026/02/03/skyryse-raises-300m-ai-flight-control-system/",
+      "verified": true,
+      "data_points": ["Autopilot Ventures lead", "Fidelity Management returning backer", "February 3, 2026 date confirmed"]
+    },
+    {
+      "id": 8,
+      "publisher": "Executive Biz",
+      "type": "Government contracting news",
+      "claim": "FAA awards Air Space Intelligence $875M contract for nationwide air traffic management modernization — the FMDS contract number 693KA726C00064 covers 12 years.",
+      "url": "https://www.executivebiz.com/articles/faa-awards-asi-875m-air-traffic-modernization-contract",
+      "verified": true,
+      "data_points": ["Contract number: 693KA726C00064", "$875M total value", "12-year term confirmed"]
+    },
+    {
+      "id": 9,
+      "publisher": "Bloomberg Law",
+      "type": "Legal/contracting news",
+      "claim": "FAA taps Air Space Intelligence to build AI traffic control tool. ASI beat Palantir Technologies and Thales for the work.",
+      "url": "https://news.bloomberglaw.com/federal-contracting/faa-taps-air-space-intelligence-to-build-ai-traffic-control-tool",
+      "verified": true,
+      "data_points": ["Palantir and Thales confirmed as losing bidders", "Bloomberg Law primary source"]
+    },
+    {
+      "id": 10,
+      "publisher": "Grand View Research",
+      "type": "Market research",
+      "claim": "AI in aviation market estimated at USD 7.8 billion in 2025, USD 9.1 billion in 2026, projected to reach USD 35.4 billion by 2033 at a CAGR of 21.4%.",
+      "url": "https://www.grandviewresearch.com/industry-analysis/ai-aviation-market-report",
+      "verified": false,
+      "notes": "[unverified — paywall, not independently confirmed vs. MarketsandMarkets]",
+      "data_points": ["$7.8B 2025 (broader scope definition)", "$35.4B by 2033", "21.4% CAGR"]
+    }
+  ],
+  "unverified_claims": [
+    "Boeing forecast of 600K+ new pilots needed by 2043 — cited widely but not directly confirmed in this research",
+    "GE Aerospace 44,000+ engine installed base — plausible but not independently confirmed in search results",
+    "Amadeus $5.6B in 2025 revenue — approximate, should be verified against Amadeus annual report",
+    "50,000-pilot gap in 2026 cited from IATA — IATA figure referenced indirectly, verify at iata.org",
+    "80% of airlines using AI report positive ROI within 18 months — from Gitnux aggregator, low reliability, treat as [unverified]"
+  ]
+}
