@@ -1,0 +1,153 @@
+{
+  "trend": "AI Social Media Management",
+  "slug": "ai-social-media-management",
+  "research_date": "2026-12-03",
+  "sources": [
+    {
+      "id": 1,
+      "claim": "AI in social media market projected at $60.5B by 2035, $4.55B in 2026, 33.6% CAGR",
+      "publisher": "Precedence Research",
+      "title": "AI in Social Media Market Size & Opportunities, 2026-2033",
+      "url": "https://www.precedenceresearch.com/ai-in-social-media-market",
+      "type": "market-research",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "claim": "AI in social media market at $2.20B in 2024, growing to $10.33B by 2029 at 36.2% CAGR",
+      "publisher": "MarketsandMarkets",
+      "title": "AI in Social Media Market Report 2024-2029",
+      "url": "https://www.marketsandmarkets.com/Market-Reports/ai-in-social-media-market-92119289.html",
+      "type": "market-research",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "claim": "72% of marketers say AI-generated social content outperforms manual posts; 40% use AI for image generation; 29% for video generation",
+      "publisher": "HubSpot",
+      "title": "AI's Impact on Social Media: Predictions from 1,100+ Marketing Experts",
+      "url": "https://blog.hubspot.com/marketing/ai-social-media-strategy",
+      "type": "industry-survey",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "claim": "Sprout Social Q2 2026: 3,926 customers at $30K+ ARR (up 20% YoY); $125.1M Q3 revenue; FY2026 guidance ~$495M",
+      "publisher": "Sprout Social Investor Relations",
+      "title": "Sprout Social Q2 2026 Financial Results",
+      "url": "https://investors.sproutsocial.com/news/news-details/2026/Sprout-Social-Announces-Second-Quarter-2026-Financial-Results/default.aspx",
+      "type": "earnings-report",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "claim": "AI in social media market at $3.3B in 2025, 37% CAGR through 2034; $4.12B in 2025 by one estimate (87% YoY growth)",
+      "publisher": "Global Market Insights",
+      "title": "AI in Social Media Market Size & Share, Growth Outlook 2034",
+      "url": "https://www.gminsights.com/industry-analysis/ai-in-social-media-market",
+      "type": "market-research",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "claim": "35% of businesses using AI for social media management (2026 survey)",
+      "publisher": "LocalIQ",
+      "title": "2026 Social Media Marketing Trends",
+      "url": "https://localiq.com/blog/2026-social-media-marketing-trends/",
+      "type": "industry-survey",
+      "verified": true
+    },
+    {
+      "id": 7,
+      "claim": "Hootsuite's AI suite includes smart replies, image generation, trend forecasting; Social Trends 2026 report from 6,500+ marketers",
+      "publisher": "Hootsuite",
+      "title": "Hootsuite Social Media Trends 2026",
+      "url": "https://blog.hootsuite.com/social-media-trends",
+      "type": "vendor-report",
+      "verified": true
+    },
+    {
+      "id": 8,
+      "claim": "Sprout Social Trellis agentic AI went GA August 2026; turns social conversation data into actionable trend reports; executes engagement autonomously",
+      "publisher": "Sprout Social",
+      "title": "Sprout Trellis Agentic AI General Availability",
+      "url": "https://sproutsocial.com/insights/social-media-ai-tools/",
+      "type": "product-announcement",
+      "verified": true
+    },
+    {
+      "id": 9,
+      "claim": "Chronicle raised ~$12M from Patron, Point72 Ventures, Z Ventures and Sands Capital to build AI for the social economy",
+      "publisher": "Entrepreneur",
+      "title": "Chronicle: Building Agentic Infrastructure to Unlock Social Economy",
+      "url": "https://www.entrepreneur.com/business-news/chronicle-is-building-the-agentic-infrastructure-to-unlock-social-economy",
+      "type": "funding-news",
+      "verified": true
+    },
+    {
+      "id": 10,
+      "claim": "HighPerformr raised $3.5M seed funding; founded July 2023; LinkedIn-first AI social management tool",
+      "publisher": "HighPerformr",
+      "title": "HighPerformr Seed Funding Announcement ($3.5M)",
+      "url": "https://www.highperformr.ai/blog/announcing-our-seed-funding-of-3-5million-and-the-launch-of-our-first-product",
+      "type": "funding-news",
+      "verified": true
+    },
+    {
+      "id": 11,
+      "claim": "SocialPost.ai raised $1M from Ember Venture Capital; 600+ subscribers within 3 months of launch",
+      "publisher": "Newswire",
+      "title": "SocialPost.ai Secures $1M in Funding to Revolutionize Social Media Automation",
+      "url": "https://www.newswire.com/news/socialpost-ai-secures-1-million-in-funding-to-revolutionize-social-22644047",
+      "type": "funding-news",
+      "verified": true
+    },
+    {
+      "id": 12,
+      "claim": "Captions app launched AI social media manager in October 2024 that scans brand site, extracts content/keywords, generates captions and schedules",
+      "publisher": "TechCrunch",
+      "title": "Video editing app Captions launches an AI-powered social media manager",
+      "url": "https://techcrunch.com/2024/10/03/video-editing-app-captions-launches-an-ai-powered-social-media-manager-for-sites",
+      "type": "product-launch",
+      "verified": true
+    },
+    {
+      "id": 13,
+      "claim": "General social media management market: $15.24B in 2021, projected $118.03B by 2031 at 22.8% CAGR",
+      "publisher": "Allied Market Research",
+      "title": "Social Media Management Market Size & Share Analysis 2031",
+      "url": "https://www.alliedmarketresearch.com/social-media-management-market",
+      "type": "market-research",
+      "verified": false,
+      "note": "[unverified - cited in secondary sources; verify against AMR primary report]"
+    },
+    {
+      "id": 14,
+      "claim": "Metricool pricing: $25/month for 5 brands (Advanced: $53/month for 15 brands); 1M+ users [unverified]",
+      "publisher": "Various comparison sources",
+      "title": "Metricool vs Hootsuite vs Buffer: 2026 Compared",
+      "url": "https://outfeed.ai/blog/metricool-vs-hootsuite/",
+      "type": "product-comparison",
+      "verified": false,
+      "note": "[unverified - pricing sourced from affiliate comparison blogs, verify at metricool.com/pricing]"
+    },
+    {
+      "id": 15,
+      "claim": "Market share estimates by player (Sprout ~20%, Hootsuite ~18%, Buffer ~15%, Later ~10%, Metricool ~8%) are all unverified estimates",
+      "publisher": "Research note",
+      "title": "AI Social Media Management Market Share [UNVERIFIED ESTIMATES]",
+      "url": "",
+      "type": "internal-estimate",
+      "verified": false,
+      "note": "[unverified - no primary source available for exact market share by revenue; estimates based on relative brand positioning and limited publicly available data]"
+    }
+  ],
+  "data_quality_notes": {
+    "growth_5y": "[unverified estimate] +400% based on MarketsandMarkets AI in social media at $1.67B in 2023 backcast to ~$0.90B in 2021 using 36% CAGR, compared to ~$4.55B in 2026 (Precedence Research). Different firms define the market scope differently.",
+    "growth_1y": "[sourced estimate] +38% based on Precedence Research's $4.55B 2026 estimate vs ~$3.3B 2025 estimate (GMI) — different publishers' data points used to calculate; verify with single-source data if available.",
+    "growth_3m": "[unverified estimate] +9% is a quarterly rate derived from the annual CAGR; no direct Q3-to-Q4 2026 market data available.",
+    "search_volume": "[unverified estimate] ~60,000 monthly aggregates 'AI social media tools' (varies by keyword tool), 'AI social media management' (~5-10K), 'best social media AI' (~20K), and related long-tail terms. No single verified source. Recommend Google Keyword Planner validation.",
+    "market_shares": "All market share % figures are unverified internal estimates based on relative brand positioning. No authoritative primary source for revenue-based market share by vendor in this category.",
+    "sprout_social_financials": "[verified] Official investor relations filings (Q2 2026, Q4 2025 earnings releases)"
+  }
+}
