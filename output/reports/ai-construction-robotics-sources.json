@@ -1,0 +1,109 @@
+{
+  "trend": "AI Construction Robotics — Autonomous Building Systems",
+  "slug": "ai-construction-robotics",
+  "research_date": "2026-12-10",
+  "sources": [
+    {
+      "id": 1,
+      "claim": "Construction robotics startups raised $1.6B in 2026, 4x the 2025 total and above the previous all-time high of $506M in 2021",
+      "url": "https://fourweekmba.com/ai-construction-robot-startups-raised-1-6b-this-year-4x-2025/",
+      "publisher": "FourWeekMBA (citing Crunchbase data)",
+      "date": "2026-10-29",
+      "reliability": "medium — secondary analysis of Crunchbase data; verify total against primary Crunchbase export"
+    },
+    {
+      "id": 2,
+      "claim": "Bedrock Robotics raised $270M Series B, total funding $870M; autonomous excavators ran commercial projects in Texas and Nevada without human operators",
+      "url": "https://www.robotics247.com/article/bedrock-robotics-raises-270m-series-b-to-accelerate-autonomous-construction-technology",
+      "publisher": "Robotics 24/7",
+      "date": "2026-02",
+      "reliability": "high — trade press with direct company sourcing"
+    },
+    {
+      "id": 3,
+      "claim": "Gravis Robotics raised $200M Series A from SoftBank in August 2026 — described as the largest Series A in construction robotics history",
+      "url": "https://www.therobotreport.com/gravis-robotics-raises-200m-autonomous-construction/",
+      "publisher": "The Robot Report",
+      "date": "2026-08",
+      "reliability": "high — primary announcement coverage by specialist robotics trade press"
+    },
+    {
+      "id": 4,
+      "claim": "TerraFirma raised $115M Series A in July 2026 for semi-autonomous infrastructure construction equipment",
+      "url": "https://www.therobotreport.com/terrafirma-raises-115m-build-robotic-infrastructure-construction/",
+      "publisher": "The Robot Report",
+      "date": "2026-07",
+      "reliability": "high — primary announcement"
+    },
+    {
+      "id": 5,
+      "claim": "Monumental raised $32M Series B (Khosla Ventures) in July 2026 for bricklaying robots expanding across Europe and UK",
+      "url": "https://fortune.com/2026/07/15/construction-robotics-startup-monumental-raises-32-million-from-khosla-ventures-to-tackle-labor-shortages/",
+      "publisher": "Fortune",
+      "date": "2026-07-15",
+      "reliability": "high — Fortune primary reporting"
+    },
+    {
+      "id": 6,
+      "claim": "Associated Builders and Contractors reported in January 2026 that the US construction industry needs nearly 800,000 workers over the next two years",
+      "url": "https://www.robotics247.com/article/bedrock-robotics-raises-270m-series-b-to-accelerate-autonomous-construction-technology",
+      "publisher": "ABC cited in Robotics 24/7",
+      "date": "2026-01",
+      "reliability": "medium — secondary citation; verify directly at abc.org"
+    },
+    {
+      "id": 7,
+      "claim": "NIOSH published its first safety bulletin specifically for construction robotics in 2026, flagging software integrity, communication failures, sensing limitations, and cybersecurity as emerging risks",
+      "url": "https://www.cdc.gov/niosh/bulletin/2026/safety-in-construction-robotics.html",
+      "publisher": "CDC / NIOSH",
+      "date": "2026-06",
+      "reliability": "high — official US government health agency publication"
+    },
+    {
+      "id": 8,
+      "claim": "Autonomous construction robots market valued at approximately $2.2B in 2026 with 18.9% CAGR projected through 2036",
+      "url": "https://finance.yahoo.com/technology/articles/autonomous-construction-robots-market-global-084500622.html",
+      "publisher": "Yahoo Finance / Meticulous Research",
+      "date": "2026",
+      "reliability": "medium — market research firm estimate; methodology proprietary; cross-reference with Coherent Market Insights ($7.79B, broader definition) and Intel Market Research ($0.37B, fully-autonomous only)"
+    },
+    {
+      "id": 9,
+      "claim": "FBR Hadrian X bricklaying robot lays 200–360 blocks per hour and built first commercial homes in Perth and Florida",
+      "url": "https://www.therobotreport.com/rbr50-company-2025/hadrian-x-bricklaying-robot-builds-first-homes-in-demo-program/",
+      "publisher": "The Robot Report",
+      "date": "2025-2026",
+      "reliability": "high — specialist robotics press with FBR company sourcing; speed figure confirmed by multiple sources"
+    },
+    {
+      "id": 10,
+      "claim": "Construction accounts for 38% of global CO2 emissions; construction is the third most dangerous US industry at 12 fatalities per 100,000 workers",
+      "url": "https://www.cdc.gov/niosh/bulletin/2024/construction-robotics.html",
+      "publisher": "CDC / NIOSH",
+      "date": "2024",
+      "reliability": "high — official US government statistics"
+    },
+    {
+      "id": 11,
+      "claim": "Dusty Robotics FieldPrinter deployed in production with Turner Construction, Skanska, and Gilbane",
+      "url": "https://www.bdcnetwork.com/aec-tech/article/55394058/50-companies-delivering-robotics-in-construction",
+      "publisher": "Building Design + Construction",
+      "date": "2026",
+      "reliability": "medium — trade press; customer deployments confirmed by company but exact project counts unverified"
+    },
+    {
+      "id": 12,
+      "claim": "Built Robotics and Penn Engineering xLAB partnership for physical AI in construction announced June 2026",
+      "url": "https://www.grasp.upenn.edu/news/built-robotics-and-penn-engineerings-xlab-partner-to-advance-physical-ai-in-construction/",
+      "publisher": "Penn Engineering GRASP Lab",
+      "date": "2026-06",
+      "reliability": "high — official university press release"
+    }
+  ],
+  "data_gaps": [
+    "Market share percentages by company are estimates based on funding scale and commercial deployment evidence — no audited revenue data is publicly available for private companies (Bedrock, Gravis, Dusty, Monumental)",
+    "Growth rates (growth_5y: +450%, growth_3m: +35%) are derived from funding data trends and market research projections, not from verified market size time series — treat as directional",
+    "Union acceptance rates and regulatory timeline for OSHA autonomous construction equipment rules are based on NIOSH advisory guidance, not binding rulemaking",
+    "FBR Hadrian X production volumes are company-claimed; independent third-party verification of commercial deployment scale not available publicly"
+  ]
+}
